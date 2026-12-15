@@ -25,3 +25,13 @@ class Solution {
         return true;
     }
 };
+
+int main() {
+    string s = "anagram";
+    string t = "mragnaa";
+    Solution obj;
+
+    bool ans = obj.isAnagram(s, t);
+    cout << (ans ? "True" : "False") << endl;
+    return 0;
+}
